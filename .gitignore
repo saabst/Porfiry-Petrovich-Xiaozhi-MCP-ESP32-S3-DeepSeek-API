@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Books (user's personal files)
+books/*.fb2
+books/*.epub
+books/*.txt
+
+# Generated output (bookmarks, logs)
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images / binaries
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
