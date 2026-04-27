@@ -32,8 +32,7 @@ output/
 .DS_Store
 Thumbs.db
 
-# Images / binaries
-*.png
+# Images / binaries (except the project logo)
 *.jpg
 *.jpeg
 *.gif
